@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Valley+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+.main-f {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 80vh;
+    padding: 48px 16px;
+    background-color: aliceblue;
+    font-family: Poppins, sans-serif;
+
+}
+
+.form {
+    width: 100%;
+    max-width: 420px;
+    padding: 32px;
+    border-radius: 18px;
+    background: #ffffff;
+    border: 1px solid #e9e3ff;
+}
+
+.form h1 {
+    margin: 0 0 24px;
+    font-size: 28px;
+    color: #5937E0;
+}
+
+.form label {
+    display: block;
+    margin-top: 14px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #6B6478;
+}
+
+.form input {
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 6px;
+    padding: 12px 14px;
+    border: 1px solid #ebe6ff;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+    color: #1F1B2D;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form input:focus {
+    border-color: #694BE3;
+    box-shadow: 0 0 0 3px rgba(105, 75, 227, 0.15);
+}
+
+.form button {
+    width: 100%;
+    margin-top: 24px;
+    padding: 13px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #694BE3, #5937E0);
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: opacity 0.2s, transform 0.15s;
+}
+
+.form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.form p {
+    margin-top: 18px;
+    font-size: 14px;
+    color: #6B6478;
+    text-align: center;
+}
+
+.form p a {
+    color: #694BE3;
+    font-weight: 600;
+    text-decoration: none;
+}
+
